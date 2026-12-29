@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://xiker-tech.com/sitemap.xml
